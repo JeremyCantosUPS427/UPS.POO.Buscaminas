@@ -6,10 +6,11 @@ out/
 
 ### Eclipse ###
 .apt_generated
-.classpath
 .factorypath
-.project
-.settings
+# Compartir solo los ajustes necesarios para abrir el proyecto en Eclipse.
+/.settings/*
+!/.settings/org.eclipse.jdt.core.prefs
+!/.settings/org.eclipse.core.resources.prefs
 .springBeans
 .sts4-cache
 bin/
